@@ -1,0 +1,13 @@
+{"ts":"2026-12-10T02:01:00Z","user":"alice","ip":"203.0.113.9","action":"login","outcome":"failure"}
+{"ts":"2026-12-10T02:02:00Z","user":"alice","ip":"203.0.113.9","action":"login","outcome":"failure"}
+{"ts":"2026-12-10T02:03:00Z","user":"alice","ip":"203.0.113.9","action":"login","outcome":"failure"}
+{"ts":"2026-12-10T02:04:00Z","user":"alice","ip":"203.0.113.9","action":"login","outcome":"failure"}
+{"ts":"2026-12-10T02:05:00Z","user":"alice","ip":"203.0.113.9","action":"login","outcome":"failure"}
+{"ts":"2026-12-10T02:06:00Z","user":"alice","ip":"203.0.113.9","action":"login","outcome":"success"}
+{"ts":"2026-12-10T02:07:00Z","user":"rolebot","ip":"198.51.100.77","action":"role_change","outcome":"success"}
+{"ts":"2026-12-10T02:08:00Z","user":"mallory","ip":"192.0.2.44","action":"login","outcome":"failure"}
+{"ts":"2026-12-10T02:08:30Z","user":"trent","ip":"192.0.2.44","action":"login","outcome":"failure"}
+{"ts":"2026-12-10T02:09:00Z","user":"peggy","ip":"192.0.2.44","action":"login","outcome":"failure"}
+{"ts":"2026-12-10T02:09:30Z","user":"victor","ip":"192.0.2.44","action":"login","outcome":"failure"}
+{"ts":"2026-12-10T02:10:00Z","user":"walter","ip":"192.0.2.44","action":"login","outcome":"failure"}
+{"ts":"2026-12-10T11:30:00Z","user":"bob","ip":"203.0.113.20","action":"login","outcome":"success"}

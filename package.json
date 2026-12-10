@@ -1,0 +1,34 @@
+{
+  "name": "authlens",
+  "version": "0.1.0",
+  "description": "Detects brute force, password spraying, privilege changes and off-hours admin events in NDJSON auth logs",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "authlens": "bin/authlens.js"
+  },
+  "scripts": {
+    "scan": "node bin/authlens.js scan",
+    "rules": "node bin/authlens.js rules",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "security",
+    "auth",
+    "logs",
+    "detection",
+    "brute-force",
+    "siem"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
